@@ -2,7 +2,7 @@
 
 **Rediff.ip** · Last updated: December 22, 2026
 
-This Privacy Policy explains what information Rediff.ip (the "Service") collects when you connect your TikTok account, how it is used, and the choices you have. It is operated by [OWNER NAME] ("we", "us"), who is the data controller for this information.
+This Privacy Policy explains what information Rediff.ip (the "Service") collects when you connect your TikTok account, how it is used, and the choices you have. It is operated by Ramses and Guillaume ("we", "us"), who is the data controller for this information.
 
 ## 1. Information we collect
 
