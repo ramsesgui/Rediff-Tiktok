@@ -25,4 +25,4 @@ Questions about these documents: <amelie.ramses@gmail.com>
 Replace <your-username> with your GitHub username. If you named the repository something other than rediff-legal, change
 that part of the two addresses as well.
 
-With GitHub Pages turned on, this README also becomes the repository's home page, at https://<your-username>.github.io/rediff-legal/. It works as a small index that links to the two documents.
+With GitHub Pages turned on, this README also becomes the repository's home page, at https://<your-username>.github.io/rediff-tiktok/. It works as a small index that links to the two documents.
